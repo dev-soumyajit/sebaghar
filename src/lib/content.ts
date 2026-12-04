@@ -1,0 +1,94 @@
+export const homeFaqs = [
+  {
+    q: "Are you really available at night?",
+    a: "Yes. Our phone and WhatsApp are answered 24 hours a day, including Sundays and holidays. If a patient comes home late at night or a night attendant doesn't turn up, call us and we'll sort it out.",
+  },
+  {
+    q: "How quickly can someone reach our home?",
+    a: "For Mukundapur, Ajoy Nagar, Kalikapur and nearby areas, a nurse visit can usually be arranged the same day. Longer shifts and home ICU setups are typically arranged within 24 hours of confirmation.",
+  },
+  {
+    q: "Which areas of Kolkata do you cover?",
+    a: "We are based in Mukundapur and mainly serve south-east Kolkata — Ajoy Nagar, Kalikapur, Santoshpur, Nayabad, Pancha Sayar, Survey Park, Patuli, Garia and Kasba. For other areas, ask us and we'll tell you honestly if we can manage.",
+  },
+  {
+    q: "How are charges decided?",
+    a: "Charges depend on the type of care (nurse, attendant or physiotherapist) and the shift length — single visit, 12 hours or 24 hours. We tell you the full rate on the call, before anyone is sent. No hidden extras.",
+  },
+  {
+    q: "What if we're not happy with the caregiver?",
+    a: "Tell us. We'll talk to you, understand what went wrong and arrange a replacement. Families stay with us because we listen.",
+  },
+  {
+    q: "Can I see the caregiver's ID and qualification?",
+    a: "Yes. We share the caregiver's name, photo, ID and qualification details before the first shift.",
+  },
+];
+
+/**
+ * Paste real Google reviews here (with the reviewer's permission / as shown on Google).
+ * The reviews section only shows cards when this list has entries — otherwise it shows
+ * a "read our reviews on Google" block. Never add made-up reviews.
+ */
+export const reviews: { name: string; area: string; text: string; rating: number }[] = [];
+
+export const steps = [
+  {
+    title: "Call or WhatsApp us",
+    text: "Tell us about the patient — condition, doctor's advice, and what kind of help you need. A prescription or discharge summary photo helps.",
+  },
+  {
+    title: "We plan the care",
+    text: "We suggest the right person — nurse, attendant or physio — and the shift length, and tell you the charges upfront.",
+  },
+  {
+    title: "Care starts at home",
+    text: "The caregiver arrives with ID. We stay on call for the whole duration and check in with your family regularly.",
+  },
+];
+
+export const shiftPlans = [
+  {
+    name: "Single visit",
+    hours: "30–60 min",
+    text: "Injection, dressing, catheter or Ryle's tube change, sample collection, physio session.",
+  },
+  {
+    name: "12-hour shift",
+    hours: "Day or night",
+    text: "A nurse or attendant for the day (8am–8pm) or the night (8pm–8am). The most common choice after discharge.",
+    featured: true,
+  },
+  {
+    name: "24-hour live-in",
+    hours: "Round the clock",
+    text: "A live-in attendant, or two nurses in rotation, for bedridden and critical patients.",
+  },
+];
+
+export const reasons = [
+  {
+    title: "We pick up at 3 am too",
+    text: "A real person answers the phone at any hour, not an IVR menu.",
+  },
+  {
+    title: "Rates told before we send anyone",
+    text: "You know the full charge for the shift on the first call.",
+  },
+  {
+    title: "Caregivers from the neighbourhood",
+    text: "Most of our staff live in south-east Kolkata, so they're on time even when the Bypass isn't.",
+  },
+  {
+    title: "Replacement without an argument",
+    text: "If someone doesn't suit your family, we change them.",
+  },
+  {
+    title: "Updates on WhatsApp",
+    text: "Daily notes on meals, medicines and readings for family members who can't be there.",
+  },
+  {
+    title: "Bangla, Hindi, English",
+    text: "Caregivers who can talk comfortably with your parents in their own language.",
+  },
+];

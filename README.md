@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sebaghar — 24×7 Home Health Care, Mukundapur, Kolkata
 
-## Getting Started
+Website for Sebaghar (সেবাঘর), a home health care service in Dinesh Nagar, Mukundapur, Kolkata:
+home nursing, patient attendants, elderly care, ICU setup at home, physiotherapy, medical
+equipment on rent, newborn care and lab tests at home.
 
-First, run the development server:
+Built with Next.js 16 (App Router), Tailwind CSS 4 and Motion.
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where to change things
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | File |
+|---|---|
+| Phone, WhatsApp number, address, map, domain | `src/lib/site.ts` |
+| Services (text, FAQs, SEO titles) | `src/lib/services.ts` |
+| Areas served (local SEO pages) | `src/lib/areas.ts` |
+| Home FAQs, shifts, "why us", manual reviews | `src/lib/content.ts` |
+| Photos and banner slides | `src/assets/photos/`, `src/lib/photos.ts` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Live Google reviews (optional)
 
-## Learn More
+Copy `.env.example` to `.env.local` (or set them in the hosting dashboard):
 
-To learn more about Next.js, take a look at the following resources:
+- `GOOGLE_PLACES_API_KEY`: key with "Places API (New)" enabled
+- `GOOGLE_PLACE_ID`: optional, looked up from the business name if empty
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Reviews refresh every 6 hours. Without a key the site shows a "Read Google reviews" button.
+This needs server hosting (e.g. Vercel), not a static export.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## SEO
 
-## Deploy on Vercel
+Per-page titles and descriptions, canonical URLs, `sitemap.xml`, `robots.txt`, Open Graph
+image, and JSON-LD (MedicalBusiness, Service, FAQPage, BreadcrumbList). After launch, submit
+`https://sebaghar.in/sitemap.xml` in Google Search Console.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Photo credits: see `CREDITS.md`.

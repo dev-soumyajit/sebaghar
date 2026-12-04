@@ -12,21 +12,43 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 /**
  * Full-width and transparent at the top of the page; as soon as you scroll it
- * shrinks into a floating glass pill. On the home page it starts in light text
- * over the photo banner.
+ * shrinks into a floating glass pill. The pill reads what is underneath it:
+ * over a photo or dark section (marked data-nav="dark") it turns into dark glass
+ * with light text, over light sections it is light glass — so it never flashes
+ * white over a dark background.
  */
 export function Header() {
   const pathname = usePathname();
   const overHero = pathname === "/";
   const [scrolled, setScrolled] = useState(false);
+  const [overDark, setOverDark] = useState(overHero);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      setScrolled(window.scrollY > 24);
+      // which section sits behind the middle of the bar?
+      const probe = 40;
+      const dark = Array.from(document.querySelectorAll<HTMLElement>('[data-nav="dark"]')).some((el) => {
+        const r = el.getBoundingClientRect();
+        return r.top <= probe && r.bottom >= probe;
+      });
+      setOverDark(dark);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [pathname]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -36,7 +58,9 @@ export function Header() {
   }, [open]);
 
   const pill = scrolled || open;
-  const light = overHero && !pill;
+  // light (white) text whenever a dark photo/section is behind the bar; the open
+  // mobile menu is cream, so it always uses dark text
+  const light = overDark && !open;
 
   return (
     <>
@@ -44,7 +68,11 @@ export function Header() {
         <div
           className={`pointer-events-auto mx-auto flex items-center justify-between border transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
             pill
-              ? "mt-3 max-w-5xl rounded-full border-ink/10 bg-paper/80 py-2 pl-4 pr-2 shadow-[0_18px_40px_-22px_rgba(19,48,43,0.45)] backdrop-blur-xl sm:pl-5"
+              ? `mt-3 max-w-5xl rounded-full py-2 pl-4 pr-2 backdrop-blur-xl sm:pl-5 ${
+                  light
+                    ? "border-paper/15 bg-ink/45 shadow-[0_18px_40px_-22px_rgba(0,0,0,0.6)]"
+                    : "border-ink/10 bg-paper/80 shadow-[0_18px_40px_-22px_rgba(19,48,43,0.45)]"
+                }`
               : "mt-0 max-w-7xl rounded-none border-transparent bg-transparent px-2 py-5 sm:px-3"
           }`}
         >

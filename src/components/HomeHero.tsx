@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { AnimatePresence, motion } from "motion/react";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type CSSProperties } from "react";
 import { heroSlides } from "@/lib/photos";
 import { areas } from "@/lib/areas";
 import { site, whatsappLink } from "@/lib/site";
@@ -34,10 +34,22 @@ export function HomeHero() {
     return () => clearTimeout(id);
   }, [index, paused, go]);
 
+  // warm the next photo (same optimised URL the <Image> will ask for) so the
+  // cross-fade never shows an empty frame
+  useEffect(() => {
+    const next = heroSlides[(index + 1) % count].photo.src;
+    const { props } = getImageProps({ src: next, alt: "", fill: true, sizes: "100vw", quality: 75 });
+    const img = new window.Image();
+    img.sizes = props.sizes ?? "100vw";
+    if (props.srcSet) img.srcset = props.srcSet;
+    img.src = props.src;
+  }, [index, count]);
+
   const slide = heroSlides[index];
 
   return (
     <section
+      data-nav="dark"
       className="relative isolate flex min-h-[640px] items-end overflow-hidden bg-ink text-paper h-[100svh] max-h-[1000px] lg:items-center"
       aria-roledescription="carousel"
       aria-label="Sebaghar home care"
@@ -62,31 +74,21 @@ export function HomeHero() {
             animate={{ scale: 1.02 }}
             transition={{ duration: SLIDE_MS / 1000 + 1.6, ease: "linear" }}
           >
-            {[
-              { cls: "hidden md:block", pos: slide.photo.position },
-              { cls: "md:hidden", pos: slide.mobilePosition },
-            ].map(({ cls, pos }) => (
-              <Image
-                key={cls}
-                src={slide.photo.src}
-                alt={cls === "md:hidden" ? "" : slide.photo.alt}
-                fill
-                sizes="100vw"
-                quality={75}
-                placeholder="blur"
-                preload={index === 0 && cls !== "md:hidden"}
-                className={`object-cover ${cls} ${slide.flip ? "-scale-x-100" : ""}`}
-                style={{ objectPosition: pos }}
-              />
-            ))}
+            {/* one image; the crop moves between phone and desktop via CSS variables */}
+            <Image
+              src={slide.photo.src}
+              alt={slide.photo.alt}
+              fill
+              sizes="100vw"
+              quality={75}
+              placeholder="blur"
+              preload={index === 0}
+              className={`object-cover [object-position:var(--pos-m)] md:[object-position:var(--pos-d)] ${slide.flip ? "-scale-x-100" : ""}`}
+              style={{ "--pos-m": slide.mobilePosition, "--pos-d": slide.photo.position } as CSSProperties}
+            />
           </motion.div>
         </motion.div>
       </AnimatePresence>
-
-      {/* warm the next photo so the cross-fade never shows an empty frame */}
-      <div aria-hidden="true" className="pointer-events-none absolute h-px w-px overflow-hidden opacity-0">
-        <Image src={heroSlides[(index + 1) % count].photo.src} alt="" fill sizes="100vw" quality={75} loading="eager" />
-      </div>
 
       {/* shading so the text always reads */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/55 to-ink/25 lg:bg-gradient-to-r lg:from-ink/90 lg:via-ink/55 lg:to-ink/5" />

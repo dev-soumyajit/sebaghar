@@ -111,7 +111,7 @@ export function PageHero({
 export function CtaBand() {
   return (
     <section className="px-5 py-20 sm:px-8">
-      <Reveal className="grain relative mx-auto max-w-7xl overflow-hidden rounded-[32px] bg-pine px-7 py-14 text-paper sm:px-14 sm:py-20">
+      <Reveal data-nav="dark" className="grain relative mx-auto max-w-7xl overflow-hidden rounded-[32px] bg-pine px-7 py-14 text-paper sm:px-14 sm:py-20">
         <div className="relative z-10 grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <Eyebrow light>No hour is too late to call</Eyebrow>

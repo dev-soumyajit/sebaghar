@@ -7,7 +7,7 @@ import { fullAddress, site, whatsappLink } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="grain relative overflow-hidden bg-ink pb-24 pt-20 text-paper/80 md:pb-10">
+    <footer data-nav="dark" className="grain relative overflow-hidden bg-ink pb-24 pt-20 text-paper/80 md:pb-10">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>

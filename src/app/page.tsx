@@ -110,7 +110,7 @@ export default function Home() {
       </section>
 
       {/* HOSPITAL TO HOME */}
-      <section className="grain relative overflow-hidden bg-ink py-24 text-paper sm:py-32">
+      <section data-nav="dark" className="grain relative overflow-hidden bg-ink py-24 text-paper sm:py-32">
         <div className="mx-auto grid max-w-7xl gap-16 px-5 sm:px-8 lg:grid-cols-2 lg:items-center">
           <Reveal>
             <Eyebrow light>Hospital to home</Eyebrow>

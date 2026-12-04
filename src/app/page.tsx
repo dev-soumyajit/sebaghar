@@ -13,6 +13,7 @@ import { ArrowIcon, CheckIcon, PinIcon, ServiceIcon } from "@/components/Icons";
 import { services } from "@/lib/services";
 import { areas } from "@/lib/areas";
 import { homeFaqs, reasons, shiftPlans, steps } from "@/lib/content";
+import { guides } from "@/lib/guides";
 import { site } from "@/lib/site";
 
 const ticker = [
@@ -285,6 +286,61 @@ export default function Home() {
       <section className="py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <GoogleReviews />
+        </div>
+      </section>
+
+      {/* BANGLA + HINDI — so local-language searches find us too */}
+      <section className="bg-mint-soft py-20 sm:py-24">
+        <div className="mx-auto grid max-w-7xl gap-6 px-5 sm:px-8 lg:grid-cols-2">
+          <Reveal lang="bn" className="rounded-[28px] bg-paper p-8 sm:p-10">
+            <p className="font-bangla text-sm text-clay">আমরা বাংলায় কথা বলি</p>
+            <h2 className="mt-3 font-bangla text-3xl leading-snug text-ink">মুকুন্দপুরে ২৪ ঘণ্টা হোম হেলথ কেয়ার</h2>
+            <p className="mt-4 font-bangla text-lg leading-relaxed text-ink/80">
+              বাড়িতে নার্স, আয়া / অ্যাটেনডেন্ট, বয়স্কদের দেখাশোনা, বাড়িতে আইসিইউ সেটআপ, ফিজিওথেরাপি এবং অক্সিজেন
+              কনসেনট্রেটর ভাড়া — মুকুন্দপুর, অজয়নগর, কালিকাপুর, সন্তোষপুর, গড়িয়া, যাদবপুর সহ দক্ষিণ-পূর্ব কলকাতায়।
+              দিন হোক বা রাত, একটা ফোন করুন।
+            </p>
+          </Reveal>
+          <Reveal lang="hi" delay={0.08} className="rounded-[28px] bg-paper p-8 sm:p-10">
+            <p className="text-sm text-clay">हम हिंदी में भी बात करते हैं</p>
+            <h2 className="mt-3 text-3xl font-medium leading-snug text-ink">मुकुंदपुर, कोलकाता में 24 घंटे होम हेल्थ केयर</h2>
+            <p className="mt-4 text-lg leading-relaxed text-ink/80">
+              घर पर नर्स, आया / अटेंडेंट, बुज़ुर्गों की देखभाल, घर पर आईसीयू सेटअप, फ़िज़ियोथेरेपी और ऑक्सीजन
+              कॉन्सेंट्रेटर किराए पर — मुकुंदपुर, अजय नगर, कालिकापुर, संतोषपुर, गड़िया, जादवपुर और आसपास के इलाकों में।
+              दिन हो या रात, बस एक फ़ोन कीजिए।
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* GUIDES */}
+      <section className="py-24 sm:py-28">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <Reveal className="max-w-2xl">
+              <Eyebrow>Guides from our care desk</Eyebrow>
+              <h2 className="mt-5 font-display text-4xl leading-[1.08] sm:text-5xl">Answers to what families ask us every week.</h2>
+            </Reveal>
+            <Link href="/guides" className="inline-flex items-center gap-2 font-medium text-pine">
+              <span className="link-underline">All guides</span> <ArrowIcon className="h-4 w-4" />
+            </Link>
+          </div>
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
+            {guides.map((g, i) => (
+              <Reveal key={g.slug} delay={i * 0.06}>
+                <Link
+                  href={`/guides/${g.slug}`}
+                  className="group flex h-full flex-col rounded-[26px] border border-ink/10 bg-paper p-7 transition hover:border-pine/40"
+                >
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-clay">{g.readMinutes} min read</p>
+                  <h3 className="mt-4 flex-1 font-display text-[1.45rem] leading-snug group-hover:text-pine">{g.title}</h3>
+                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-pine">
+                    Read <ArrowIcon className="h-4 w-4 transition group-hover:translate-x-1" />
+                  </span>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

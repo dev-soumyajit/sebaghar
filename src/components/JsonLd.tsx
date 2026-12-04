@@ -49,6 +49,11 @@ export function businessSchema() {
       closes: "23:59",
     },
     areaServed: [
+      {
+        "@type": "GeoCircle",
+        geoMidpoint: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
+        geoRadius: 12000,
+      },
       ...areas.map((a) => ({ "@type": "Place", name: `${a.name}, Kolkata` })),
       { "@type": "City", name: "Kolkata" },
     ],

@@ -73,6 +73,7 @@ export function Footer() {
         <div className="mt-16 flex flex-col gap-4 border-t border-paper/10 pt-8 text-sm text-paper/50 sm:flex-row sm:items-center sm:justify-between">
           <p>© <CopyrightYear /> {site.legalName}. Mukundapur, Kolkata.</p>
           <div className="flex gap-6">
+            <Link href="/guides" className="hover:text-paper">Guides</Link>
             <Link href="/about" className="hover:text-paper">About</Link>
             <Link href="/contact" className="hover:text-paper">Contact</Link>
             <Link href="/privacy" className="hover:text-paper">Privacy</Link>

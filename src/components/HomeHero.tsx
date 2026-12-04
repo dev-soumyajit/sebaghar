@@ -4,6 +4,7 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useState } from "react";
 import { heroSlides } from "@/lib/photos";
+import { areas } from "@/lib/areas";
 import { site, whatsappLink } from "@/lib/site";
 import { ArrowIcon, PhoneIcon, WhatsAppIcon } from "./Icons";
 
@@ -14,7 +15,7 @@ const facts = [
   ["24×7", "Phone & WhatsApp"],
   ["Same day", "Nurse visits"],
   ["8 · 12 · 24 hr", "Shift options"],
-  ["10 areas", "South-east Kolkata"],
+  [`${areas.length} areas`, "South-east Kolkata"],
 ];
 
 /** Full-screen photo carousel for the home page banner. */

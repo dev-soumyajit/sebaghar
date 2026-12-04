@@ -9,11 +9,19 @@ export const homeFaqs = [
   },
   {
     q: "Which areas of Kolkata do you cover?",
-    a: "We are based in Mukundapur and mainly serve south-east Kolkata — Ajoy Nagar, Kalikapur, Santoshpur, Nayabad, Pancha Sayar, Survey Park, Patuli, Garia and Kasba. For other areas, ask us and we'll tell you honestly if we can manage.",
+    a: "We are based in Mukundapur and mainly serve south-east Kolkata — Ajoy Nagar, Kalikapur, Santoshpur, Nayabad, Pancha Sayar, Survey Park, Patuli, Garia, Kasba, Anandapur, Jadavpur, Baghajatin and Haltu. For other areas, ask us and we'll tell you honestly if we can manage.",
   },
   {
     q: "How are charges decided?",
     a: "Charges depend on the type of care (nurse, attendant or physiotherapist) and the shift length — single visit, 12 hours or 24 hours. We tell you the full rate on the call, before anyone is sent. No hidden extras.",
+  },
+  {
+    q: "Is there an aya centre or nursing bureau near Mukundapur?",
+    a: "Yes — Sebaghar works from Prahallad Bhavan, Dinesh Nagar, Mukundapur, close to RTIICS and Manipal Hospitals on the EM Bypass. We send trained aya / attendants, nurses and physiotherapists, and rent out medical equipment, 24 hours a day.",
+  },
+  {
+    q: "Do you provide a nurse or attendant for one night only?",
+    a: "Yes. You can book a single 12-hour night shift (8 pm – 8 am) — useful the first night after discharge or when the family needs a night's rest.",
   },
   {
     q: "What if we're not happy with the caregiver?",

@@ -92,6 +92,38 @@ export const areas: Area[] = [
     nearby: ["Ruby crossing", "Kasba New Market", "Rajdanga"],
     hospitals: ["Ruby General Hospital", "RTIICS"],
   },
+  {
+    slug: "anandapur",
+    name: "Anandapur",
+    blurb:
+      "Anandapur sits just north of Mukundapur on the EM Bypass, so it's one of the quickest places for us to reach. Families here often call us after a stay at one of the Bypass hospitals for a nurse at home, an oxygen concentrator on rent or a night attendant.",
+    nearby: ["Anandapur Main Road", "Madurdaha", "Kasba side"],
+    hospitals: ["Fortis Hospital Anandapur", "Ruby General Hospital", "RTIICS"],
+  },
+  {
+    slug: "jadavpur",
+    name: "Jadavpur",
+    blurb:
+      "Across Jadavpur, from the 8B bus stand side to the quieter lanes behind the station, we look after many elderly parents living on their own. Our caregivers handle the daily routine, medicines and doctor visits, and families get an update on WhatsApp.",
+    nearby: ["8B Bus Stand", "Jadavpur Station Road", "Bijoygarh", "Sulekha"],
+    hospitals: ["KPC Medical College & Hospital", "RTIICS"],
+  },
+  {
+    slug: "baghajatin",
+    name: "Baghajatin",
+    blurb:
+      "Baghajatin's busy neighbourhood is a short ride from our Mukundapur office. We send nurses for injections and dressings, trained aya / attendants for bedridden patients, and physiotherapists for stroke and knee-replacement recovery at home.",
+    nearby: ["Baghajatin Station", "Baghajatin Rail Gate", "Patuli side"],
+    hospitals: ["KPC Medical College & Hospital", "Peerless Hospital"],
+  },
+  {
+    slug: "haltu",
+    name: "Haltu",
+    blurb:
+      "In Haltu and Purba Haltu, between Kasba and Jadavpur, families call us for 12-hour and 24-hour patient care, hospital beds and air mattresses on rent, and early-morning blood tests at home for elderly parents.",
+    nearby: ["Purba Haltu", "Garfa", "Kalikapur side"],
+    hospitals: ["Ruby General Hospital", "Peerless Hospital"],
+  },
 ];
 
 export function getArea(slug: string) {

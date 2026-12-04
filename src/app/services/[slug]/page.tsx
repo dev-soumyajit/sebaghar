@@ -12,6 +12,7 @@ import { getService, services } from "@/lib/services";
 import { areas } from "@/lib/areas";
 import { site } from "@/lib/site";
 import { servicePhoto } from "@/lib/photos";
+import { serviceSeo, siteKeywords } from "@/lib/seo";
 
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
@@ -24,6 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
   return {
     title: s.seoTitle,
     description: s.seoDescription,
+    keywords: [...(serviceSeo[s.slug]?.keywords ?? []), ...siteKeywords.slice(0, 4)],
     alternates: { canonical: `/services/${s.slug}` },
     openGraph: { title: s.seoTitle, description: s.seoDescription, url: `/services/${s.slug}` },
   };
@@ -50,6 +52,11 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         title={s.name}
         lead={s.short}
       >
+        {serviceSeo[s.slug] && (
+          <p className="mt-5 text-sm text-muted">
+            <span className="font-medium text-ink/70">Also called:</span> {serviceSeo[s.slug].aliases.join(" · ")}
+          </p>
+        )}
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <ButtonWhatsApp text={s.whatsappText} label="Book on WhatsApp" />
           <ButtonCall />
@@ -168,6 +175,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
             "@type": "Service",
             name: s.name,
             serviceType: s.name,
+            alternateName: serviceSeo[s.slug]?.aliases,
             description: s.seoDescription,
             url: `${site.url}/services/${s.slug}`,
             provider: { "@id": businessId },

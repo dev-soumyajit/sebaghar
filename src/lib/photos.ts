@@ -45,6 +45,9 @@ export const servicePhoto: Record<string, Photo> = {
   "medical-equipment-rental": photos.pulseOximeter,
   "mother-and-baby-care": photos.motherBabyWindow,
   "lab-tests-at-home": photos.bloodSample,
+  "post-surgery-care-at-home": photos.bedsideIcuCare,
+  "palliative-care-at-home": photos.elderlyCouple,
+  "dementia-care-at-home": photos.grandfather,
 };
 
 /**

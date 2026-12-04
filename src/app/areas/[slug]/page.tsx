@@ -18,10 +18,19 @@ export async function generateMetadata({ params }: PageProps<"/areas/[slug]">): 
   const a = getArea(slug);
   if (!a) return {};
   const title = `24×7 Home Nursing & Patient Care in ${a.name}, Kolkata | Sebaghar`;
-  const description = `Nurse at home, patient attendant, elderly care, ICU setup and physiotherapy in ${a.name}, Kolkata. Sebaghar is based in Mukundapur — call or WhatsApp any time, day or night.`;
+  const description = `Nurse at home, aya / patient attendant, elderly care, ICU setup, physiotherapy and oxygen concentrator on rent in ${a.name}, Kolkata. Sebaghar is based in Mukundapur — call or WhatsApp any time, day or night.`;
   return {
     title,
     description,
+    keywords: [
+      `home nursing ${a.name} Kolkata`,
+      `nurse at home ${a.name}`,
+      `aya centre ${a.name}`,
+      `patient attendant ${a.name}`,
+      `elderly care ${a.name} Kolkata`,
+      `physiotherapy at home ${a.name}`,
+      `oxygen concentrator on rent ${a.name}`,
+    ],
     alternates: { canonical: `/areas/${a.slug}` },
     openGraph: { title, description, url: `/areas/${a.slug}` },
   };

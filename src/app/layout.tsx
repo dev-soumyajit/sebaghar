@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { JsonLd, businessSchema } from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { siteKeywords, verification } from "@/lib/seo";
 
 const display = Fraunces({
   variable: "--font-fraunces",
@@ -36,18 +37,18 @@ export const metadata: Metadata = {
   description,
   applicationName: site.name,
   keywords: [
-    "home health care Mukundapur",
-    "24x7 home care Kolkata",
-    "nurse at home Kolkata",
-    "home nursing Mukundapur",
-    "patient attendant Kolkata",
-    "ayah centre Mukundapur",
+    ...siteKeywords,
     "elderly care Kolkata",
     "ICU setup at home Kolkata",
     "physiotherapy at home Kolkata",
     "oxygen concentrator on rent Kolkata",
-    "24×7 Health Care Services Mukundapur",
+    "hospital bed on rent Kolkata",
+    "blood test at home Kolkata",
   ],
+  verification: {
+    google: verification.google,
+    other: verification.bing ? { "msvalidate.01": verification.bing } : undefined,
+  },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

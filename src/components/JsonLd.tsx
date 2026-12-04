@@ -22,7 +22,7 @@ export function businessSchema() {
     name: site.legalName,
     alternateName: [site.name, site.alternateName, site.nameBangla],
     description:
-      "24×7 home health care in Mukundapur, Kolkata: home nursing, patient attendants, elderly care, ICU setup at home, physiotherapy, medical equipment on rent and lab tests at home.",
+      "24×7 home health care in Mukundapur, Kolkata: emergency nurse visits, wound dressing, IV cannulation, Ryle's tube placement, colostomy care, home nursing, patient attendants, elderly care, ICU setup at home, physiotherapy, medical equipment on rent and lab tests at home.",
     url: site.url,
     logo: `${site.url}/logo.svg`,
     image: `${site.url}/opengraph-image`,

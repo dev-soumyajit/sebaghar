@@ -9,7 +9,7 @@ import { services } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Home Care Services in Mukundapur, Kolkata | Nursing, Attendant, ICU at Home",
   description:
-    "All Sebaghar home care services in Mukundapur and south-east Kolkata — home nursing, patient attendant, elderly care, ICU setup, physiotherapy, equipment on rent, lab tests and newborn care.",
+    "All Sebaghar home care services in Mukundapur and south-east Kolkata — 24×7 emergency nurse visits, wound dressing, IV cannulation, Ryle's tube placement, colostomy care, home nursing, patient attendant, elderly care, ICU setup, physiotherapy, equipment on rent, lab tests and newborn care.",
   alternates: { canonical: "/services" },
 };
 

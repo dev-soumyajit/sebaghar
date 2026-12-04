@@ -9,7 +9,7 @@ import { Faq } from "@/components/Faq";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { JsonLd, faqSchema } from "@/components/JsonLd";
 import { ButtonWhatsApp, CtaBand, Eyebrow } from "@/components/Blocks";
-import { ArrowIcon, CheckIcon, PinIcon, ServiceIcon } from "@/components/Icons";
+import { ArrowIcon, CheckIcon, PhoneIcon, PinIcon, ServiceIcon } from "@/components/Icons";
 import { services } from "@/lib/services";
 import { areas } from "@/lib/areas";
 import { homeFaqs, reasons, shiftPlans, steps } from "@/lib/content";
@@ -17,7 +17,12 @@ import { guides } from "@/lib/guides";
 import { site } from "@/lib/site";
 
 const ticker = [
+  "24×7 emergency nurse visit",
   "Home nursing",
+  "Wound dressing",
+  "IV cannulation",
+  "Ryle's tube placement",
+  "Colostomy bag change",
   "Patient attendant / ayah",
   "ICU setup at home",
   "Elderly care",
@@ -27,6 +32,14 @@ const ticker = [
   "Blood test at home",
   "Newborn care",
 ];
+
+const urgent = [
+  { slug: "emergency-nurse-visit", icon: "emergency", label: "Emergency nurse visit", note: "Day or night, at your door" },
+  { slug: "wound-care-at-home", icon: "wound", label: "Wound care & dressing", note: "Surgical, bed sore, diabetic foot" },
+  { slug: "iv-cannulation-at-home", icon: "drip", label: "IV cannulation", note: "Cannula, drips, IV injections" },
+  { slug: "ryles-tube-insertion-at-home", icon: "tube", label: "Ryle's tube placement", note: "Insertion, re-insertion, change" },
+  { slug: "colostomy-care-at-home", icon: "stoma", label: "Colostomy bag change", note: "Stoma care, leaks, training" },
+] as const;
 
 export default function Home() {
   return (
@@ -106,6 +119,66 @@ export default function Home() {
               })}
             </Carousel>
           </div>
+        </div>
+      </section>
+
+      {/* URGENT NURSING — procedures that can't wait till morning */}
+      <section className="scroll-mt-28 pb-24 sm:pb-28" id="urgent">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <Reveal className="relative overflow-hidden rounded-[32px] border border-clay/25 bg-[#fbeee6] p-7 sm:p-12">
+            <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-center">
+              <div>
+                <p className="inline-flex items-center gap-2.5 rounded-full bg-clay px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-paper">
+                  <span className="relative flex h-2 w-2">
+                    <span className="absolute inset-0 animate-ping-slow rounded-full bg-paper" />
+                    <span className="relative h-2 w-2 rounded-full bg-paper" />
+                  </span>
+                  Urgent nursing · 24×7
+                </p>
+                <h2 className="mt-6 font-display text-4xl leading-[1.08] sm:text-5xl">
+                  Tube came out at 2 am? <em className="text-clay">Call us before the emergency ward.</em>
+                </h2>
+                <p className="mt-5 max-w-lg text-lg leading-relaxed text-ink/75">
+                  A qualified nurse comes home for the problems that can&apos;t wait till morning — and
+                  that don&apos;t need a tiring trip back to hospital.
+                </p>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <a
+                    href={site.phoneHref}
+                    className="inline-flex items-center gap-3 rounded-full bg-clay px-6 py-4 font-medium text-paper transition hover:bg-ink"
+                  >
+                    <PhoneIcon className="h-5 w-5" /> Call {site.phoneDisplay}
+                  </a>
+                  <ButtonWhatsApp text="URGENT: Hello Sebaghar, we need a nurse at home now. Patient details and problem:" />
+                </div>
+              </div>
+
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {urgent.map((u) => (
+                  <li key={u.slug} className={u.slug === "emergency-nurse-visit" ? "sm:col-span-2" : ""}>
+                    <Link
+                      href={`/services/${u.slug}`}
+                      className="group flex h-full items-center gap-4 rounded-2xl border border-ink/10 bg-paper p-4 transition hover:border-clay/50 hover:shadow-[0_18px_40px_-28px_rgba(19,48,43,0.5)]"
+                    >
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#fbeee6] text-clay">
+                        <ServiceIcon name={u.icon} className="h-7 w-7" />
+                      </span>
+                      <span className="flex-1">
+                        <span className="block font-display text-lg leading-snug">{u.label}</span>
+                        <span className="block text-sm text-muted">{u.note}</span>
+                      </span>
+                      <ArrowIcon className="h-4 w-4 shrink-0 text-clay transition group-hover:translate-x-1" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <p className="mt-10 border-t border-ink/10 pt-5 text-sm text-ink/65">
+              <strong className="font-semibold text-ink/80">Not an ambulance service.</strong> For chest pain,
+              breathing trouble, unconsciousness, a stroke, a fit or heavy bleeding, call <a href="tel:112" className="link-underline text-clay">112</a> or
+              go to the nearest hospital emergency straight away.
+            </p>
+          </Reveal>
         </div>
       </section>
 

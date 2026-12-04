@@ -90,6 +90,49 @@ const paths: Record<IconName, React.ReactNode> = {
       <circle cx="18.5" cy="22" r=".8" fill="currentColor" />
     </>
   ),
+  emergency: (
+    <>
+      <path d="M16 4v3M6.5 8l2 2M25.5 8l-2 2" />
+      <path d="M9 22v-5a7 7 0 0 1 14 0v5" />
+      <path d="M6 22h20v4H6z" />
+      <path d="M16 14v5M13.5 16.5h5" />
+    </>
+  ),
+  wound: (
+    <>
+      <rect x="5" y="11" width="22" height="10" rx="5" transform="rotate(-35 16 16)" />
+      <rect x="12" y="12" width="8" height="8" rx="1.5" transform="rotate(-35 16 16)" />
+      <circle cx="15" cy="15" r=".7" fill="currentColor" />
+      <circle cx="17.2" cy="16.8" r=".7" fill="currentColor" />
+    </>
+  ),
+  drip: (
+    <>
+      <path d="M10 4h8v9a4 4 0 0 1-8 0z" />
+      <path d="M10 8h8" />
+      <path d="M14 17v3" />
+      <path d="M14 23v.5" />
+      <path d="M14 20c0 4 2 7 6.5 7H26" />
+      <path d="M22 4v3M22 10v.5" />
+    </>
+  ),
+  tube: (
+    <>
+      <path d="M8.5 13.5c0-4.7 3.5-8.5 8-8.5 4.4 0 7.5 3.3 7.5 7.6 0 2.4-1 3.9-1 5.9v2.5" />
+      <path d="M8.5 13.5L6.5 17h2.5" />
+      <path d="M11 22c1.3 1.6 3.3 2.5 5.5 2.5" />
+      <path d="M13 12.5c2.5 0 3 2 3 4.5v11" />
+      <circle cx="17.5" cy="11" r=".8" fill="currentColor" />
+    </>
+  ),
+  stoma: (
+    <>
+      <path d="M9 7h14a2 2 0 0 1 2 2v12a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V9a2 2 0 0 1 2-2z" />
+      <circle cx="16" cy="14" r="3.5" />
+      <circle cx="16" cy="14" r="1" fill="currentColor" />
+      <path d="M11 23h10" />
+    </>
+  ),
 };
 
 export function ServiceIcon({ name, ...props }: P & { name: IconName }) {

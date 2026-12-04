@@ -20,6 +20,10 @@ export const homeFaqs = [
     a: "Yes — Sebaghar works from Prahallad Bhavan, Dinesh Nagar, Mukundapur, close to RTIICS and Manipal Hospitals on the EM Bypass. We send trained aya / attendants, nurses and physiotherapists, and rent out medical equipment, 24 hours a day.",
   },
   {
+    q: "Can a nurse come at night for a Ryle's tube, catheter or colostomy problem?",
+    a: "Yes. Call us at any hour — we send a qualified nurse for Ryle's tube re-insertion, catheter change, IV cannula, colostomy bag change and wound dressing. For chest pain, breathing trouble or unconsciousness, call 112 or go to hospital immediately.",
+  },
+  {
     q: "Do you provide a nurse or attendant for one night only?",
     a: "Yes. You can book a single 12-hour night shift (8 pm – 8 am) — useful the first night after discharge or when the family needs a night's rest.",
   },

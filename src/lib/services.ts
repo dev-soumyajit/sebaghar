@@ -6,7 +6,12 @@ export type IconName =
   | "physio"
   | "equipment"
   | "baby"
-  | "lab";
+  | "lab"
+  | "emergency"
+  | "wound"
+  | "drip"
+  | "tube"
+  | "stoma";
 
 export type Service = {
   slug: string;
@@ -23,6 +28,205 @@ export type Service = {
 };
 
 export const services: Service[] = [
+  {
+    slug: "emergency-nurse-visit",
+    name: "Emergency Nurse Visit (24×7)",
+    icon: "emergency",
+    short:
+      "A qualified nurse at your door at any hour — for a blocked catheter, a pulled-out Ryle's tube, a leaking colostomy bag, a cannula or a dressing that can't wait till morning.",
+    seoTitle: "Emergency Nurse at Home 24×7 in Mukundapur, Kolkata | Urgent Nursing Visit",
+    seoDescription:
+      "Urgent nurse visit at home, day or night, in Mukundapur and south-east Kolkata — catheter, Ryle's tube, IV cannula, colostomy bag change and wound dressing. Call +91 86175 21722.",
+    intro: [
+      "Some problems always seem to happen at 2 am: the Ryle's tube comes out, the urine catheter blocks, the colostomy bag leaks or the cannula stops working. Going back to hospital emergency for these is exhausting for an elderly or bedridden patient — and often not needed.",
+      "Call us at any hour. We'll ask a few questions about the patient, tell you honestly whether a home visit is right, and send a qualified nurse with the basic supplies. If it sounds like a medical emergency, we'll tell you to go to hospital straight away.",
+    ],
+    includes: [
+      "Urine catheter block, leak or change",
+      "Ryle's tube (NG tube) re-insertion as advised by the doctor",
+      "IV cannula insertion or re-site for prescribed drips and injections",
+      "Colostomy / ileostomy bag leak and change",
+      "Wound, bed-sore or surgical dressing that has soaked or opened",
+      "Checking BP, sugar, oxygen and temperature, and updating the doctor",
+    ],
+    goodFor: [
+      "Bedridden and elderly patients at home",
+      "Patients recently discharged from hospital",
+      "Families who can't take the patient out at night",
+      "Patients on home IV antibiotics or fluids",
+    ],
+    faqs: [
+      {
+        q: "Is this an ambulance or emergency room service?",
+        a: "No. We send a nurse for nursing problems at home. For chest pain, breathing trouble, unconsciousness, a stroke, a fit or heavy bleeding, call 112 or go to the nearest hospital emergency immediately.",
+      },
+      {
+        q: "How fast can the nurse reach at night?",
+        a: "For Mukundapur, Ajoy Nagar, Kalikapur, Nayabad and nearby, we tell you the expected arrival time on the call, depending on the hour and the distance. We never promise a time we can't keep.",
+      },
+      {
+        q: "Do we need a prescription?",
+        a: "For injections, IV drips and medicines, yes — the nurse follows the doctor's written advice. Please keep the prescription or discharge summary ready, or send a photo on WhatsApp.",
+      },
+    ],
+    whatsappText: "URGENT: Hello Sebaghar, we need a nurse at home now. Patient details and problem:",
+  },
+  {
+    slug: "wound-care-at-home",
+    name: "Wound Care & Dressing at Home",
+    icon: "wound",
+    short:
+      "Clean, sterile dressing at home for surgical wounds, bed sores, diabetic foot wounds and burns — by a trained nurse.",
+    seoTitle: "Wound Dressing at Home in Kolkata | Bed Sore & Diabetic Foot Care, Mukundapur",
+    seoDescription:
+      "Wound care and dressing at home in Mukundapur and south-east Kolkata — surgical wound, bed sore (pressure ulcer), diabetic foot and burn dressing by qualified nurses. Daily or alternate-day visits.",
+    intro: [
+      "A wound that isn't dressed properly heals slowly and can get infected. Taking a weak or bedridden patient to a clinic every day for a dressing is hard on everyone.",
+      "Our nurses come home with sterile dressing material, follow the surgeon's or doctor's instructions, and keep a simple record of how the wound looks at each visit — so the doctor can see the progress at follow-up.",
+    ],
+    includes: [
+      "Surgical wound and suture/staple line dressing",
+      "Bed sore (pressure ulcer) dressing and prevention advice",
+      "Diabetic foot wound dressing",
+      "Minor burn dressing as advised by the doctor",
+      "Suture and staple removal on the doctor's advice",
+      "Photos and notes shared with the family and doctor on WhatsApp",
+    ],
+    goodFor: [
+      "After surgery or a hospital stay",
+      "Bedridden patients with bed sores",
+      "Diabetic patients with foot wounds",
+      "Elderly patients who can't travel to a clinic",
+    ],
+    faqs: [
+      {
+        q: "How often does the dressing need to be changed?",
+        a: "That depends on the wound and the doctor's advice — some need a daily dressing, others every two or three days. We'll plan visits to match the prescription.",
+      },
+      {
+        q: "Do you bring the dressing material?",
+        a: "Our nurses carry basic sterile supplies. Special dressings prescribed by the doctor (for example silver or foam dressings) can be bought by the family or arranged by us — we'll tell you the cost first.",
+      },
+    ],
+    whatsappText: "Hello Sebaghar, we need a nurse for wound dressing at home. Details:",
+  },
+  {
+    slug: "iv-cannulation-at-home",
+    name: "IV Cannulation & Drip at Home",
+    icon: "drip",
+    short:
+      "IV cannula insertion and prescribed IV drips, antibiotics and injections given at home by a qualified nurse.",
+    seoTitle: "IV Cannulation & IV Drip at Home in Kolkata | Nurse Visit, Mukundapur",
+    seoDescription:
+      "IV cannula insertion, IV fluids, IV antibiotics and injections at home in Mukundapur and south-east Kolkata by qualified nurses, as prescribed by your doctor. Day and night visits.",
+    intro: [
+      "Many patients go home from hospital still needing IV antibiotics or fluids for a few days. Others need a drip during a bout of weakness or dehydration that their doctor wants treated at home.",
+      "Our nurse inserts the cannula, runs the drip at the prescribed rate, watches the patient during it, and takes care of the cannula site between doses — strictly following the doctor's written prescription.",
+    ],
+    includes: [
+      "IV cannula insertion and re-site when it blocks or swells",
+      "IV fluids and IV antibiotics as prescribed",
+      "IM, IV and subcutaneous injections",
+      "Cannula site care and flushing",
+      "Watching for reactions during the drip",
+      "A dose chart kept at home for the doctor",
+    ],
+    goodFor: [
+      "Home IV antibiotics after discharge",
+      "Prescribed IV fluids for weakness or dehydration",
+      "Elderly patients with difficult veins",
+      "Patients who can't sit in a clinic for hours",
+    ],
+    faqs: [
+      {
+        q: "Can you give a drip without a prescription?",
+        a: "No. IV fluids and medicines are given only on a doctor's written prescription. If you don't have one yet, please speak to your doctor first — we're happy to coordinate with them.",
+      },
+      {
+        q: "How long does a cannula last?",
+        a: "Usually around 72 hours, or sooner if it blocks, hurts or the area swells. Our nurse checks the site at every visit and re-sites it when needed.",
+      },
+    ],
+    whatsappText: "Hello Sebaghar, we need a nurse for IV cannula / drip at home. Details:",
+  },
+  {
+    slug: "ryles-tube-insertion-at-home",
+    name: "Ryle's Tube (NG Tube) Placement",
+    icon: "tube",
+    short:
+      "Ryle's tube insertion, re-insertion and change at home, plus training for the family on safe tube feeding.",
+    seoTitle: "Ryle's Tube Insertion at Home in Kolkata | NG Tube Change, Mukundapur",
+    seoDescription:
+      "Ryle's tube (nasogastric / NG tube) insertion, re-insertion and change at home in Mukundapur and south-east Kolkata by trained nurses. Tube feeding training for families. Available 24×7.",
+    intro: [
+      "Patients after a stroke, with advanced dementia or with swallowing problems are often sent home on a Ryle's tube. When it comes out or needs changing, the family usually has to rush back to hospital.",
+      "Our trained nurses place or change the Ryle's tube at home as advised by the patient's doctor, check the position before any feed is given, and show the family how to give feeds and medicines through the tube safely.",
+    ],
+    includes: [
+      "Ryle's tube (NG tube) insertion and re-insertion",
+      "Routine tube change as advised",
+      "Checking the tube's position before feeding",
+      "Tube feeding — feeds, water and crushed medicines",
+      "Mouth, nose and skin care around the tube",
+      "Training the family or attendant on safe feeding",
+    ],
+    goodFor: [
+      "Patients after a stroke",
+      "Advanced dementia or Parkinson's",
+      "Swallowing difficulty after illness or surgery",
+      "Bedridden patients on tube feeds",
+    ],
+    faqs: [
+      {
+        q: "The Ryle's tube came out at night. What should we do?",
+        a: "Don't push it back in yourself and don't give any feed. Call us — we'll arrange a nurse visit. If the patient is coughing badly or struggling to breathe, go to hospital emergency immediately.",
+      },
+      {
+        q: "Can every patient have the tube placed at home?",
+        a: "Most patients can, if their doctor agrees. Some patients — for example after certain head or face injuries or surgery — must have it placed in hospital. We'll ask about this on the call.",
+      },
+    ],
+    whatsappText: "Hello Sebaghar, we need a nurse for Ryle's tube placement at home. Details:",
+  },
+  {
+    slug: "colostomy-care-at-home",
+    name: "Colostomy & Stoma Bag Change",
+    icon: "stoma",
+    short:
+      "Colostomy, ileostomy and urostomy bag change and stoma skin care at home, with training for the family.",
+    seoTitle: "Colostomy Bag Change at Home in Kolkata | Stoma Care Nurse, Mukundapur",
+    seoDescription:
+      "Colostomy, ileostomy and urostomy bag change and stoma care at home in Mukundapur and south-east Kolkata — leak management, skin care and family training by trained nurses.",
+    intro: [
+      "Living with a colostomy is a big change, especially in the first weeks after surgery. Leaking bags, sore skin around the stoma and not knowing how to change the pouch are the most common worries families call us about.",
+      "Our nurses change the bag gently and privately, look after the skin around the stoma, and teach the patient or a family member to do it themselves with confidence — so you don't depend on anyone for long.",
+    ],
+    includes: [
+      "Colostomy, ileostomy and urostomy bag (pouch) change",
+      "Measuring and cutting the base plate to the right size",
+      "Care of red or sore skin around the stoma",
+      "Managing leaks and odour",
+      "Teaching the patient and family to change the bag",
+      "Telling you when to see the surgeon",
+    ],
+    goodFor: [
+      "The first weeks after stoma surgery",
+      "Elderly or weak patients who can't manage the bag",
+      "Bags that keep leaking",
+      "Cancer patients with a stoma",
+    ],
+    faqs: [
+      {
+        q: "Will the nurse bring the colostomy bags?",
+        a: "Stoma bags and base plates are usually specific to the patient, so please keep your prescribed supplies at home. If you run short, tell us the brand and size and we'll help you source them.",
+      },
+      {
+        q: "When should we call the surgeon?",
+        a: "If the stoma turns dark, purple or black, swells a lot, bleeds heavily, or there's no output with pain or vomiting — contact the surgeon or go to hospital straight away.",
+      },
+    ],
+    whatsappText: "Hello Sebaghar, we need a nurse for colostomy / stoma bag change at home. Details:",
+  },
   {
     slug: "home-nursing-care",
     name: "Home Nursing Care",

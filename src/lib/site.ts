@@ -1,10 +1,6 @@
 /**
  * One place for every business detail used across the site, the SEO tags and the
  * structured data. Change it here and it changes everywhere.
- *
- * TODO before launch (marked "CONFIRM" below):
- *  - phone / whatsapp number of the client
- *  - exact map coordinates (open the Google Maps pin, right-click > copy lat,lng)
  */
 
 export const site = {
@@ -16,10 +12,9 @@ export const site = {
   tagline: "Home health care in Mukundapur, Kolkata — day and night",
   url: "https://sebaghar.in",
 
-  // CONFIRM: replace with the client's real numbers (digits only for whatsapp)
-  phoneDisplay: "+91 98300 00000",
-  phoneHref: "tel:+919830000000",
-  whatsappNumber: "919830000000",
+  phoneDisplay: "+91 86175 21722",
+  phoneHref: "tel:+918617521722",
+  whatsappNumber: "918617521722", // digits only, with country code
   email: "care@sebaghar.in",
 
   address: {
@@ -34,8 +29,8 @@ export const site = {
     country: "IN",
   },
 
-  // CONFIRM: approximate pin for Dinesh Nagar, Mukundapur
-  geo: { lat: 22.4936, lng: 88.4006 },
+  // from the Google Maps listing's plus code FCQ4+V2 Kolkata (7MJCFCQ4+V2)
+  geo: { lat: 22.48969, lng: 88.40506 },
 
   googleMapsUrl: "https://www.google.com/maps?cid=11973134871727279545",
   googleReviewUrl: "https://www.google.com/maps?cid=11973134871727279545",

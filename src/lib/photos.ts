@@ -48,6 +48,11 @@ export const servicePhoto: Record<string, Photo> = {
   "post-surgery-care-at-home": photos.bedsideIcuCare,
   "palliative-care-at-home": photos.elderlyCouple,
   "dementia-care-at-home": photos.grandfather,
+  "emergency-nurse-visit": photos.pulseOximeter,
+  "wound-care-at-home": photos.caregiverHand,
+  "iv-cannulation-at-home": photos.bedsideIcuCare,
+  "ryles-tube-insertion-at-home": photos.doctorElderly,
+  "colostomy-care-at-home": photos.elderlyCouple,
 };
 
 /**

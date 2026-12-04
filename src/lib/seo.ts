@@ -111,6 +111,60 @@ export const serviceSeo: Record<string, { aliases: string[]; keywords: string[] 
       "pathology lab test at home Kolkata",
     ],
   },
+  "emergency-nurse-visit": {
+    aliases: ["emergency nurse at home", "urgent nurse visit", "night nurse visit", "nurse on call 24 hours", "home visit nurse at night"],
+    keywords: [
+      "emergency nurse at home Kolkata",
+      "24 hour nurse home visit Kolkata",
+      "urgent nurse visit Mukundapur",
+      "nurse at night Kolkata",
+      "catheter change at home at night",
+      "home nursing emergency Kolkata",
+    ],
+  },
+  "wound-care-at-home": {
+    aliases: ["wound dressing at home", "bed sore dressing", "pressure ulcer care", "diabetic foot dressing", "suture removal at home"],
+    keywords: [
+      "wound dressing at home Kolkata",
+      "wound care at home Mukundapur",
+      "bed sore dressing at home Kolkata",
+      "diabetic foot wound dressing Kolkata",
+      "stitch removal at home Kolkata",
+      "dressing nurse at home",
+    ],
+  },
+  "iv-cannulation-at-home": {
+    aliases: ["cannula at home", "IV drip at home", "saline at home", "IV injection at home", "IV antibiotics at home"],
+    keywords: [
+      "IV cannulation at home Kolkata",
+      "IV drip at home Kolkata",
+      "saline drip at home Mukundapur",
+      "IV injection at home Kolkata",
+      "cannula insertion at home",
+      "IV antibiotics at home Kolkata",
+    ],
+  },
+  "ryles-tube-insertion-at-home": {
+    aliases: ["Ryles tube", "rice tube", "NG tube insertion", "nasogastric tube at home", "feeding tube change"],
+    keywords: [
+      "Ryles tube insertion at home Kolkata",
+      "Ryle's tube change at home",
+      "NG tube insertion at home Kolkata",
+      "nasogastric tube at home Mukundapur",
+      "feeding tube nurse at home",
+      "rice tube insertion at home",
+    ],
+  },
+  "colostomy-care-at-home": {
+    aliases: ["colostomy bag change", "stoma care", "ileostomy bag change", "urostomy care", "ostomy nurse at home"],
+    keywords: [
+      "colostomy bag change at home Kolkata",
+      "stoma care nurse Kolkata",
+      "ileostomy care at home Kolkata",
+      "colostomy care Mukundapur",
+      "ostomy nurse at home",
+    ],
+  },
   "post-surgery-care-at-home": {
     aliases: ["post operative care", "after surgery care", "post discharge care", "recovery care at home"],
     keywords: [

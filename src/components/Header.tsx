@@ -173,8 +173,10 @@ export function Header() {
         )}
       </AnimatePresence>
 
-      {/* other pages start below the fixed bar; the home banner runs underneath it */}
-      {!overHero && <div aria-hidden="true" className="h-[88px]" />}
+      {/* every page starts below the fixed bar; the home banner pulls itself up
+          under it with -mt-[88px]. Kept independent of the pathname on purpose:
+          on Vercel the prerendered shell can't rely on usePathname(). */}
+      <div aria-hidden="true" className="h-[88px]" />
     </>
   );
 }

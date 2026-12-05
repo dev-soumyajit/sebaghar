@@ -50,7 +50,7 @@ export function HomeHero() {
   return (
     <section
       data-nav="dark"
-      className="relative isolate flex min-h-[640px] items-end overflow-hidden bg-ink text-paper h-[100svh] max-h-[1000px] lg:items-center"
+      className="relative isolate -mt-[88px] flex min-h-[640px] items-end overflow-hidden bg-ink text-paper h-[100svh] max-h-[1000px] lg:items-center"
       aria-roledescription="carousel"
       aria-label="Sebaghar home care"
       onKeyDown={(e) => {

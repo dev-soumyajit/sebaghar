@@ -75,6 +75,23 @@ export function businessSchema() {
   };
 }
 
+/**
+ * Tells Google the site's name for the search result header ("Sebaghar" instead
+ * of "sebaghar.in"). Google reads it from the home page.
+ */
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    name: site.name,
+    alternateName: [site.legalName, site.alternateName, "sebaghar.in"],
+    url: `${site.url}/`,
+    inLanguage: "en-IN",
+    publisher: { "@id": businessId },
+  };
+}
+
 export function faqSchema(items: { q: string; a: string }[]) {
   return {
     "@context": "https://schema.org",

@@ -7,7 +7,7 @@ import { servicePhoto } from "@/lib/photos";
 import { Reveal } from "@/components/Reveal";
 import { Faq } from "@/components/Faq";
 import { EnquiryForm } from "@/components/EnquiryForm";
-import { JsonLd, faqSchema } from "@/components/JsonLd";
+import { JsonLd, faqSchema, websiteSchema } from "@/components/JsonLd";
 import { ButtonWhatsApp, CtaBand, Eyebrow } from "@/components/Blocks";
 import { ArrowIcon, CheckIcon, PhoneIcon, PinIcon, ServiceIcon } from "@/components/Icons";
 import { services } from "@/lib/services";
@@ -451,7 +451,7 @@ export default function Home() {
       </section>
 
       <CtaBand />
-      <JsonLd data={faqSchema(homeFaqs)} />
+      <JsonLd data={[websiteSchema(), faqSchema(homeFaqs)]} />
     </>
   );
 }

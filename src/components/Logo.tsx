@@ -52,7 +52,7 @@ export function Logo({
             compact ? "mt-0 max-h-0 opacity-0" : "mt-1 max-h-4 opacity-100"
           } ${light ? "text-mint" : "text-pine"}`}
         >
-          24×7 Home Care · Kolkata
+          24×7 Health Care Services
         </span>
       </span>
     </span>

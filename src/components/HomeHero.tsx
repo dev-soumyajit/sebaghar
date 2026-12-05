@@ -99,7 +99,7 @@ export function HomeHero() {
 
           <h1>
             <span className="block text-xs font-semibold uppercase tracking-[0.24em] text-[#f2b796]">
-              24×7 Home Health Care · Mukundapur, Kolkata
+              24×7 Health Care Services · Mukundapur, Kolkata
             </span>
             <AnimatePresence mode="wait">
               <motion.span key={index} className="mt-4 block font-display text-[2.35rem] leading-[1.04] sm:text-6xl lg:text-[4.4rem]">

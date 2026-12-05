@@ -28,7 +28,7 @@ export default async function Image() {
           </svg>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <span style={{ fontSize: 54, fontWeight: 600 }}>Sebaghar</span>
-            <span style={{ fontSize: 20, letterSpacing: 5, color: "#dcebe4" }}>24×7 HOME CARE · KOLKATA</span>
+            <span style={{ fontSize: 20, letterSpacing: 5, color: "#dcebe4" }}>24×7 HEALTH CARE SERVICES · KOLKATA</span>
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>

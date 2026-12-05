@@ -6,9 +6,18 @@
 export const site = {
   name: "Sebaghar",
   nameBangla: "সেবাঘর",
-  legalName: "Sebaghar 24×7 Home Health Care",
+  legalName: "Sebaghar 24×7 Health Care Services",
   /** the name the business currently uses on Google Maps, kept for NAP matching */
   alternateName: "24×7 Health Care Services",
+  // how the business is written on Google Maps and on its banner, so searches
+  // for any spelling ("24*7 health care", "24x7 health care services") match
+  otherNames: [
+    "24×7 Health care services",
+    "24x7 Health Care Services",
+    "24*7 Health Care Services",
+    "24/7 Health Care Services",
+    "24*7 হেলথ কেয়ার সার্ভিসেস",
+  ],
   tagline: "Home health care in Mukundapur, Kolkata — day and night",
   url: "https://sebaghar.in",
 

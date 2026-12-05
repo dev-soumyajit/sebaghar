@@ -7,7 +7,7 @@ import { JsonLd, breadcrumbSchema } from "@/components/JsonLd";
 import { fullAddress, site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact Sebaghar | 24×7 Home Care, Mukundapur, Kolkata 700099",
+  title: "Contact Sebaghar 24×7 Health Care Services | Mukundapur, Kolkata 700099",
   description: `Call or WhatsApp Sebaghar any time for home nursing, attendants and ICU setup. Office: ${fullAddress}, near RTIICS & Manipal Hospitals Mukundapur.`,
   alternates: { canonical: "/contact" },
 };

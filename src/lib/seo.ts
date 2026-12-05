@@ -6,6 +6,10 @@
  */
 
 export const siteKeywords = [
+  "24x7 health care services",
+  "24*7 health care services Kolkata",
+  "24x7 health care Mukundapur",
+  "24 hours health care service Kolkata",
   "home health care Kolkata",
   "home care service Kolkata",
   "24 hours home care Kolkata",

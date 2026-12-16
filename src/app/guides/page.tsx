@@ -9,7 +9,7 @@ import { guides } from "@/lib/guides";
 export const metadata: Metadata = {
   title: "Home Care Guides for Kolkata Families | Sebaghar",
   description:
-    "Practical guides from our care desk in Mukundapur — choosing between an aya and a nurse, bringing a patient home from hospital, and renting an oxygen concentrator in Kolkata.",
+    "Home care guides from Sebaghar, Mukundapur — aya or nurse, bringing a patient home, bed sores, stroke care, oxygen concentrators and home nursing charges.",
   alternates: { canonical: "/guides" },
   keywords: guides.flatMap((g) => g.keywords),
 };

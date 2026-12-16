@@ -27,9 +27,9 @@ const bangla = Noto_Serif_Bengali({
   preload: false,
 });
 
-const title = "24×7 Health Care Services in Mukundapur, Kolkata | Home Nurse & Attendant";
+const title = "Sebaghar | 24×7 Health Care Services in Mukundapur, Kolkata";
 const description =
-  "Sebaghar (24×7 Health Care Services) provides round-the-clock home nursing, emergency nurse visits, patient attendants (ayah), elderly care, ICU setup at home, physiotherapy and medical equipment on rent in Mukundapur, Ajoy Nagar, Kalikapur & south-east Kolkata. Call or WhatsApp any time.";
+  "Sebaghar (24×7 Health Care Services), Mukundapur, Kolkata: home nurse, aya/attendant, emergency nurse visits, elderly & ICU care at home. Call any time.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

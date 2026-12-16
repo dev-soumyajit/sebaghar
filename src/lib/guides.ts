@@ -74,7 +74,7 @@ export const guides: Guide[] = [
     slug: "bringing-patient-home-from-hospital",
     title: "Bringing a patient home from hospital: a checklist for Kolkata families",
     description:
-      "A practical discharge checklist — what to ask the doctor, what to arrange at home, and what equipment and care you may need — for families bringing a patient home in Kolkata.",
+      "A discharge checklist for Kolkata families — what to ask the doctor, how to prepare the room, which equipment to rent and who will care for the patient.",
     keywords: ["patient discharge checklist", "care after hospital discharge Kolkata", "home care after discharge", "post discharge care at home"],
     published: "2026-12-04",
     readMinutes: 6,
@@ -166,6 +166,147 @@ export const guides: Guide[] = [
         heading: "Safety at home",
         body: [
           "Keep the concentrator in a ventilated spot, at least a foot from walls and curtains. No smoking, agarbatti, diyas or gas stove near the patient while oxygen is running. Check the patient's oxygen level with a pulse oximeter a few times a day and note it down for the doctor.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "bed-sore-care-at-home",
+    title: "Bed sores at home: how to prevent and care for them in a bedridden patient",
+    description:
+      "Why bed sores (pressure ulcers) happen, the early signs to look for, and how to prevent and dress them at home for a bedridden or elderly patient in Kolkata.",
+    keywords: ["bed sore care at home", "pressure ulcer prevention", "bed sore dressing Kolkata", "bedridden patient care at home"],
+    published: "2026-12-16",
+    readMinutes: 5,
+    relatedService: "wound-care-at-home",
+    sections: [
+      {
+        heading: "Why bed sores happen",
+        body: [
+          "A bed sore (pressure ulcer) forms when the same patch of skin is pressed against the bed or chair for too long and its blood supply is cut off. It is most common over the tailbone, hips, heels, shoulder blades and the back of the head.",
+          "Elderly, bedridden and paralysed patients, people with diabetes and anyone who is very thin or not eating well are most at risk. Kolkata's humid weather and wet diapers make the skin softer and easier to break.",
+        ],
+      },
+      {
+        heading: "Early signs to check every day",
+        body: ["Look at the pressure points once a day, ideally during the morning sponge bath:"],
+        list: [
+          "Red or dark patch that doesn't fade a few seconds after you press it",
+          "Skin that feels warmer, harder or softer than the skin around it",
+          "Blister, peeling or a shallow open wound",
+          "Pain or burning when the patient is turned",
+        ],
+      },
+      {
+        heading: "How to prevent them",
+        body: [],
+        list: [
+          "Turn the patient every two hours, day and night — left side, back, right side",
+          "Use an air mattress (alternating pressure mattress) for anyone in bed most of the day",
+          "Keep the skin clean and dry; change diapers promptly and use a barrier cream",
+          "Keep heels off the bed with a soft pillow under the calves",
+          "Give enough protein and water, as the doctor or dietician advises",
+          "Never drag the patient up the bed — lift with a draw sheet",
+        ],
+      },
+      {
+        heading: "If a sore has already formed",
+        body: [
+          "Show it to the doctor early — a small sore heals in days, a deep one can take months. Do not apply home remedies, powders or ointments without advice.",
+          "A trained nurse cleans and dresses the wound as prescribed, checks for infection, and keeps a record (often with photos) so the doctor can see whether it is healing. Call the doctor at once for fever, a bad smell, pus or blackened skin.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "home-care-after-stroke-kolkata",
+    title: "Caring for a parent at home after a stroke: a guide for Kolkata families",
+    description:
+      "What to arrange when a parent comes home after a stroke — safety, feeding, Ryle's tube, physiotherapy, bed sore prevention and when to call the doctor.",
+    keywords: ["care after stroke at home", "stroke patient care Kolkata", "paralysis patient care at home", "stroke physiotherapy at home Kolkata"],
+    published: "2026-12-16",
+    readMinutes: 6,
+    relatedService: "physiotherapy-at-home",
+    sections: [
+      {
+        heading: "The first weeks matter most",
+        body: [
+          "Most recovery after a stroke happens in the first three to six months, and a good routine at home makes a real difference. The aim is to keep the patient safe, well fed and moving as much as the doctor allows.",
+        ],
+      },
+      {
+        heading: "Make the home safe",
+        body: [],
+        list: [
+          "A hospital bed with side rails if the patient can't turn or sit up alone",
+          "An air mattress to prevent bed sores",
+          "A clear path to the bathroom, a commode chair and grab support",
+          "Someone with the patient at night for the first few weeks",
+        ],
+      },
+      {
+        heading: "Eating, swallowing and the Ryle's tube",
+        body: [
+          "Many stroke patients have trouble swallowing, which can make food go into the lungs. Follow the doctor's advice exactly — some patients come home on a Ryle's tube for feeding. Never give water or food by mouth unless the doctor has said it is safe.",
+          "If the tube comes out, don't push it back yourself. A trained nurse can re-insert it at home, if the doctor agrees.",
+        ],
+      },
+      {
+        heading: "Physiotherapy at home",
+        body: [
+          "Regular physiotherapy helps the weak side regain strength and prevents stiff joints. Sessions at home — usually several times a week — save the patient from tiring trips, and the physiotherapist can teach the family simple exercises for the days in between.",
+        ],
+      },
+      {
+        heading: "When to call the doctor or go to hospital",
+        body: [
+          "Go to the hospital emergency immediately for new weakness, slurred speech, a drooping face, a severe headache, a fit or unconsciousness — these can be signs of another stroke. Call the doctor for fever, breathing trouble, fewer wet diapers or a new bed sore.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "home-nursing-charges-kolkata",
+    title: "How home nursing and attendant charges are decided in Kolkata",
+    description:
+      "What decides the cost of a home nurse, aya or attendant in Kolkata — caregiver type, shift length, the patient's needs — and what to ask before you book.",
+    keywords: ["home nurse charges Kolkata", "aya charges per day Kolkata", "home nursing cost Kolkata", "patient attendant charges"],
+    published: "2026-12-16",
+    readMinutes: 4,
+    relatedService: "home-nursing-care",
+    sections: [
+      {
+        heading: "Why there is no single price",
+        body: [
+          "Families often ask for one rate on the first call. In practice the charge depends on who is needed, for how long and how much care the patient needs. A clear answer comes once the agency understands the patient.",
+        ],
+      },
+      {
+        heading: "What decides the charge",
+        body: [],
+        list: [
+          "Type of caregiver — a qualified nurse (GNM / B.Sc) costs more than a trained attendant (aya)",
+          "Shift length — a single visit, a 12-hour day or night shift, or 24-hour live-in care",
+          "The patient's condition — a bedridden, ICU-level or tube-fed patient needs more skill",
+          "Procedures — injections, IV drips, Ryle's tube or catheter change, wound dressing",
+          "Equipment on rent — oxygen concentrator, hospital bed, air mattress",
+          "Night calls and urgent visits",
+        ],
+      },
+      {
+        heading: "Questions to ask before you book",
+        body: [],
+        list: [
+          "What is the full rate for this shift, and is anything charged extra later?",
+          "Is the caregiver a nurse or an attendant, and can I see their ID and training?",
+          "What happens if the caregiver takes leave or doesn't suit us?",
+          "How do I pay, and do I get a receipt?",
+        ],
+      },
+      {
+        heading: "How we do it",
+        body: [
+          "We tell you the full rate on the first call, before anyone is sent, based on what the patient needs. If a nurse visit plus an attendant is enough instead of round-the-clock nursing, we'll suggest that — it's usually the most practical and affordable choice.",
         ],
       },
     ],

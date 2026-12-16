@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Areas We Serve | Home Health Care in South-East Kolkata | Sebaghar",
   description:
-    "Sebaghar provides 24×7 home nursing and patient care in Mukundapur, Ajoy Nagar, Kalikapur, Santoshpur, Nayabad, Pancha Sayar, Survey Park, Patuli, Garia, Kasba, Anandapur, Jadavpur, Baghajatin and Haltu.",
+    "Sebaghar home nursing & patient care in Mukundapur, Ajoy Nagar, Kalikapur, Santoshpur, Nayabad, Patuli, Garia, Kasba, Jadavpur and more of south-east Kolkata.",
   alternates: { canonical: "/areas" },
 };
 

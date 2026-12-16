@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/lib/services";
 import { areas } from "@/lib/areas";
-import { site } from "@/lib/site";
+import { site, SITE_UPDATED } from "@/lib/site";
 import { guides } from "@/lib/guides";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const page = (path: string, priority: number, changeFrequency: "weekly" | "monthly" | "yearly" = "monthly") => ({
     url: `${site.url}${path}`,
+    lastModified: SITE_UPDATED,
     changeFrequency,
     priority,
   });

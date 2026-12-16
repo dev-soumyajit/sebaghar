@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/areas/[slug]">): 
   const a = getArea(slug);
   if (!a) return {};
   const title = `24×7 Home Nursing & Patient Care in ${a.name}, Kolkata | Sebaghar`;
-  const description = `Nurse at home, aya / patient attendant, elderly care, ICU setup, physiotherapy and oxygen concentrator on rent in ${a.name}, Kolkata. Sebaghar is based in Mukundapur — call or WhatsApp any time, day or night.`;
+  const description = `Home nurse, aya / attendant, elderly care, ICU setup and physiotherapy at home in ${a.name}, Kolkata — Sebaghar, Mukundapur. Call or WhatsApp 24×7.`;
   return {
     title,
     description,

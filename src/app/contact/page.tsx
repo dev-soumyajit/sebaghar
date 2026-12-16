@@ -8,7 +8,7 @@ import { fullAddress, site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Sebaghar 24×7 Health Care Services | Mukundapur, Kolkata 700099",
-  description: `Call or WhatsApp Sebaghar any time for home nursing, attendants and ICU setup. Office: ${fullAddress}, near RTIICS & Manipal Hospitals Mukundapur.`,
+  description: `Call or WhatsApp Sebaghar (24×7 Health Care Services) any time. Office: Dinesh Nagar, Mukundapur, Kolkata 700099, near RTIICS & Manipal Hospitals.`,
   alternates: { canonical: "/contact" },
 };
 

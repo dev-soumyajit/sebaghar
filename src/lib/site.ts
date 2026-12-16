@@ -3,6 +3,9 @@
  * structured data. Change it here and it changes everywhere.
  */
 
+/** bump when page content changes; used as <lastmod> in the sitemap */
+export const SITE_UPDATED = "2026-12-16";
+
 export const site = {
   name: "Sebaghar",
   nameBangla: "সেবাঘর",

@@ -9,7 +9,7 @@ import { photos } from "@/lib/photos";
 export const metadata: Metadata = {
   title: "About Sebaghar | 24×7 Health Care Services, Mukundapur, Kolkata",
   description:
-    "Sebaghar (formerly listed as 24×7 Health Care Services) is a home health care team in Dinesh Nagar, Mukundapur, looking after patients and elders across south-east Kolkata.",
+    "Sebaghar — 24×7 Health Care Services — is a home health care team in Dinesh Nagar, Mukundapur, caring for patients and elders across south-east Kolkata.",
   alternates: { canonical: "/about" },
 };
 

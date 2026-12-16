@@ -33,6 +33,16 @@ const ticker = [
   "Newborn care",
 ];
 
+const nearbyHospitals = [
+  "RTIICS (Narayana)",
+  "Manipal Hospitals Mukundapur (formerly AMRI)",
+  "Medica Superspecialty Hospital",
+  "Ruby General Hospital",
+  "Peerless Hospital",
+  "Fortis Hospital Anandapur",
+  "KPC Medical College",
+];
+
 const urgent = [
   { slug: "emergency-nurse-visit", icon: "emergency", label: "Emergency nurse visit", note: "Day or night, at your door" },
   { slug: "wound-care-at-home", icon: "wound", label: "Wound care & dressing", note: "Surgical, bed sore, diabetic foot" },
@@ -331,7 +341,15 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <p className="mt-8 text-muted">
+            <div className="mt-8 rounded-2xl border border-pine/15 bg-paper/70 p-5">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-clay">Close to the EM Bypass hospitals</h3>
+              <p className="mt-2 leading-relaxed text-ink/80">
+                Families often call us on the day of discharge from {nearbyHospitals.join(", ")} — and we
+                start nursing or attendant care at home the same day where we can.
+              </p>
+              <p className="mt-2 text-xs text-muted">Sebaghar is an independent home-care service and is not affiliated with these hospitals.</p>
+            </div>
+            <p className="mt-6 text-muted">
               Somewhere else in Kolkata? <a href={site.phoneHref} className="link-underline text-pine">Call and ask</a> — we&apos;ll be honest about whether we can reach on time.
             </p>
           </Reveal>
@@ -371,7 +389,8 @@ export default function Home() {
             <p className="mt-4 font-bangla text-lg leading-relaxed text-ink/80">
               বাড়িতে নার্স, আয়া / অ্যাটেনডেন্ট, বয়স্কদের দেখাশোনা, বাড়িতে আইসিইউ সেটআপ, ফিজিওথেরাপি এবং অক্সিজেন
               কনসেনট্রেটর ভাড়া — মুকুন্দপুর, অজয়নগর, কালিকাপুর, সন্তোষপুর, গড়িয়া, যাদবপুর সহ দক্ষিণ-পূর্ব কলকাতায়।
-              দিন হোক বা রাত, একটা ফোন করুন।
+              দিন হোক বা রাত, একটা ফোন করুন। আয়া সেন্টার, নার্সিং সার্ভিস, রোগীর দেখাশোনা আর হাসপাতাল থেকে ছুটির পর
+              বাড়িতে নার্স — সবই এক জায়গায়।
             </p>
           </Reveal>
           <Reveal lang="hi" delay={0.08} className="rounded-[28px] bg-paper p-8 sm:p-10">
@@ -380,7 +399,8 @@ export default function Home() {
             <p className="mt-4 text-lg leading-relaxed text-ink/80">
               घर पर नर्स, आया / अटेंडेंट, बुज़ुर्गों की देखभाल, घर पर आईसीयू सेटअप, फ़िज़ियोथेरेपी और ऑक्सीजन
               कॉन्सेंट्रेटर किराए पर — मुकुंदपुर, अजय नगर, कालिकापुर, संतोषपुर, गड़िया, जादवपुर और आसपास के इलाकों में।
-              दिन हो या रात, बस एक फ़ोन कीजिए।
+              दिन हो या रात, बस एक फ़ोन कीजिए। आया सेंटर, नर्सिंग सर्विस, मरीज़ की देखभाल और अस्पताल से छुट्टी के
+              बाद घर पर नर्स — सब एक ही जगह।
             </p>
           </Reveal>
         </div>

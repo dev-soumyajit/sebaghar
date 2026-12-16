@@ -20,6 +20,14 @@ export const homeFaqs = [
     a: "Yes — Sebaghar works from Prahallad Bhavan, Dinesh Nagar, Mukundapur, close to RTIICS and Manipal Hospitals on the EM Bypass. We send trained aya / attendants, nurses and physiotherapists, and rent out medical equipment, 24 hours a day.",
   },
   {
+    q: "Can you send a nurse after discharge from Medica, RTIICS or Manipal Hospitals Mukundapur?",
+    a: "Yes. Our office is in Dinesh Nagar, Mukundapur, a few minutes from RTIICS, Manipal Hospitals (formerly AMRI) and Medica on the EM Bypass. Share the discharge summary on WhatsApp and we can usually start home nursing or attendant care the same day. We are an independent service, not part of any hospital.",
+  },
+  {
+    q: "Is Sebaghar the same as 24×7 Health Care Services on Google Maps?",
+    a: "Yes. Sebaghar is the website of 24×7 Health Care Services (২৪×৭ হেলথ কেয়ার সার্ভিসেস) in Dinesh Nagar, Mukundapur — the same team, phone number and address.",
+  },
+  {
     q: "Can a nurse come at night for a Ryle's tube, catheter or colostomy problem?",
     a: "Yes. Call us at any hour — we send a qualified nurse for Ryle's tube re-insertion, catheter change, IV cannula, colostomy bag change and wound dressing. For chest pain, breathing trouble or unconsciousness, call 112 or go to hospital immediately.",
   },

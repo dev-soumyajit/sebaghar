@@ -22,11 +22,28 @@ export const siteKeywords = [
   "home care near EM Bypass",
   "home health care Mukundapur",
   "24×7 Health Care Services Mukundapur",
+  "Sebaghar",
+  "Sebaghar Kolkata",
+  "nursing agency Kolkata",
+  "nursing bureau Kolkata",
+  "home care agency Kolkata",
+  "caretaker service Kolkata",
+  "home nurse near me",
+  "nurse service near Mukundapur",
+  "24 hour nursing service Kolkata",
+  "bedridden patient care at home Kolkata",
+  "old age care at home Kolkata",
+  "home nursing near Medica Mukundapur",
+  "home nursing near RTIICS",
+  "nurse after hospital discharge Kolkata",
+  "আয়া সেন্টার কলকাতা",
+  "বাড়িতে নার্স মুকুন্দপুর",
+  "आया सेंटर कोलकाता",
 ];
 
 export const serviceSeo: Record<string, { aliases: string[]; keywords: string[] }> = {
   "home-nursing-care": {
-    aliases: ["nurse at home", "home nurse", "private nurse", "night nurse", "GNM nurse at home", "injection at home", "dressing at home"],
+    aliases: ["nurse at home", "home nurse", "private nurse", "night nurse", "GNM nurse at home", "nursing agency", "nursing bureau", "injection at home", "dressing at home"],
     keywords: [
       "home nursing Kolkata",
       "nurse at home Mukundapur",

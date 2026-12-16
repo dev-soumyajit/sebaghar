@@ -97,10 +97,10 @@ export function HomeHero() {
       <div className="mx-auto w-full max-w-7xl px-5 pb-36 pt-32 sm:px-8 md:pb-28 lg:pb-16 lg:pt-28">
         <div className="max-w-4xl">
 
-          <h1>
-            <span className="block text-xs font-semibold uppercase tracking-[0.24em] text-[#f2b796]">
-              24×7 Health Care Services · Mukundapur, Kolkata
-            </span>
+          <h1 className="block text-xs font-semibold uppercase tracking-[0.24em] text-[#f2b796]">
+            Sebaghar · 24×7 Health Care Services · Mukundapur, Kolkata
+          </h1>
+          <p>
             <AnimatePresence mode="wait">
               <motion.span key={index} className="mt-4 block font-display text-[2.35rem] leading-[1.04] sm:text-6xl lg:text-[4.4rem]">
                 {slide.title.map((line, i) => (
@@ -118,7 +118,7 @@ export function HomeHero() {
                 ))}
               </motion.span>
             </AnimatePresence>
-          </h1>
+          </p>
 
           <AnimatePresence mode="wait">
             <motion.p

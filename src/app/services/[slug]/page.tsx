@@ -22,12 +22,13 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
   const { slug } = await params;
   const s = getService(slug);
   if (!s) return {};
+  const title = s.seoTitle.includes("Sebaghar") ? s.seoTitle : `${s.seoTitle} | Sebaghar`;
   return {
-    title: s.seoTitle,
+    title,
     description: s.seoDescription,
     keywords: [...(serviceSeo[s.slug]?.keywords ?? []), ...siteKeywords.slice(0, 4)],
     alternates: { canonical: `/services/${s.slug}` },
-    openGraph: { title: s.seoTitle, description: s.seoDescription, url: `/services/${s.slug}` },
+    openGraph: { title, description: s.seoDescription, url: `/services/${s.slug}` },
   };
 }
 

@@ -36,7 +36,7 @@ export const services: Service[] = [
       "A qualified nurse at your door at any hour — for a blocked catheter, a pulled-out Ryle's tube, a leaking colostomy bag, a cannula or a dressing that can't wait till morning.",
     seoTitle: "Emergency Nurse at Home 24×7 in Mukundapur, Kolkata | Urgent Nursing Visit",
     seoDescription:
-      "Urgent nurse visit at home, day or night, in Mukundapur and south-east Kolkata — catheter, Ryle's tube, IV cannula, colostomy bag change and wound dressing. Call +91 86175 21722.",
+      "Emergency nurse at home, day or night, in Mukundapur & south-east Kolkata — catheter, Ryle's tube, IV cannula, colostomy and wound care. Call 86175 21722.",
     intro: [
       "Some problems always seem to happen at 2 am: the Ryle's tube comes out, the urine catheter blocks, the colostomy bag leaks or the cannula stops working. Going back to hospital emergency for these is exhausting for an elderly or bedridden patient — and often not needed.",
       "Call us at any hour. We'll ask a few questions about the patient, tell you honestly whether a home visit is right, and send a qualified nurse with the basic supplies. If it sounds like a medical emergency, we'll tell you to go to hospital straight away.",
@@ -79,7 +79,7 @@ export const services: Service[] = [
       "Clean, sterile dressing at home for surgical wounds, bed sores, diabetic foot wounds and burns — by a trained nurse.",
     seoTitle: "Wound Dressing at Home in Kolkata | Bed Sore & Diabetic Foot Care, Mukundapur",
     seoDescription:
-      "Wound care and dressing at home in Mukundapur and south-east Kolkata — surgical wound, bed sore (pressure ulcer), diabetic foot and burn dressing by qualified nurses. Daily or alternate-day visits.",
+      "Wound dressing at home in Mukundapur & south-east Kolkata — surgical wounds, bed sores, diabetic foot and burns, by qualified nurses. Daily or alternate days.",
     intro: [
       "A wound that isn't dressed properly heals slowly and can get infected. Taking a weak or bedridden patient to a clinic every day for a dressing is hard on everyone.",
       "Our nurses come home with sterile dressing material, follow the surgeon's or doctor's instructions, and keep a simple record of how the wound looks at each visit — so the doctor can see the progress at follow-up.",
@@ -118,7 +118,7 @@ export const services: Service[] = [
       "IV cannula insertion and prescribed IV drips, antibiotics and injections given at home by a qualified nurse.",
     seoTitle: "IV Cannulation & IV Drip at Home in Kolkata | Nurse Visit, Mukundapur",
     seoDescription:
-      "IV cannula insertion, IV fluids, IV antibiotics and injections at home in Mukundapur and south-east Kolkata by qualified nurses, as prescribed by your doctor. Day and night visits.",
+      "IV cannula, IV drip, IV antibiotics and injections at home in Mukundapur & south-east Kolkata by qualified nurses, as your doctor prescribes. Day & night.",
     intro: [
       "Many patients go home from hospital still needing IV antibiotics or fluids for a few days. Others need a drip during a bout of weakness or dehydration that their doctor wants treated at home.",
       "Our nurse inserts the cannula, runs the drip at the prescribed rate, watches the patient during it, and takes care of the cannula site between doses — strictly following the doctor's written prescription.",
@@ -157,7 +157,7 @@ export const services: Service[] = [
       "Ryle's tube insertion, re-insertion and change at home, plus training for the family on safe tube feeding.",
     seoTitle: "Ryle's Tube Insertion at Home in Kolkata | NG Tube Change, Mukundapur",
     seoDescription:
-      "Ryle's tube (nasogastric / NG tube) insertion, re-insertion and change at home in Mukundapur and south-east Kolkata by trained nurses. Tube feeding training for families. Available 24×7.",
+      "Ryle's tube (NG tube) insertion, re-insertion and change at home in Mukundapur & south-east Kolkata by trained nurses, plus tube-feeding training. 24×7.",
     intro: [
       "Patients after a stroke, with advanced dementia or with swallowing problems are often sent home on a Ryle's tube. When it comes out or needs changing, the family usually has to rush back to hospital.",
       "Our trained nurses place or change the Ryle's tube at home as advised by the patient's doctor, check the position before any feed is given, and show the family how to give feeds and medicines through the tube safely.",
@@ -196,7 +196,7 @@ export const services: Service[] = [
       "Colostomy, ileostomy and urostomy bag change and stoma skin care at home, with training for the family.",
     seoTitle: "Colostomy Bag Change at Home in Kolkata | Stoma Care Nurse, Mukundapur",
     seoDescription:
-      "Colostomy, ileostomy and urostomy bag change and stoma care at home in Mukundapur and south-east Kolkata — leak management, skin care and family training by trained nurses.",
+      "Colostomy, ileostomy and urostomy bag change and stoma care at home in Mukundapur & south-east Kolkata — leaks, skin care and family training.",
     intro: [
       "Living with a colostomy is a big change, especially in the first weeks after surgery. Leaking bags, sore skin around the stoma and not knowing how to change the pouch are the most common worries families call us about.",
       "Our nurses change the bag gently and privately, look after the skin around the stoma, and teach the patient or a family member to do it themselves with confidence — so you don't depend on anyone for long.",
@@ -235,7 +235,7 @@ export const services: Service[] = [
       "GNM and B.Sc nurses for injections, IV drips, dressings, catheter and Ryle's tube care at home.",
     seoTitle: "Home Nursing Care in Mukundapur, Kolkata | 24×7 Nurse at Home",
     seoDescription:
-      "Qualified nurses at home in Mukundapur and south-east Kolkata for injections, IV, wound dressing, catheter, Ryle's tube and post-surgery care. 8, 12 & 24-hour shifts. Call or WhatsApp.",
+      "Qualified nurses at home in Mukundapur & south-east Kolkata — injections, IV, dressings, catheter, Ryle's tube, post-surgery care. 12 & 24-hour shifts.",
     intro: [
       "When the doctor says the patient can go home but still needs injections, dressings or an IV line, the days after discharge are the hardest. Our nurses take that load off the family — they follow the discharge sheet, keep the medicine chart and call the treating doctor when something doesn't look right.",
       "We send GNM / B.Sc nurses for single visits (a dressing or an injection) or for 8, 12 and 24-hour shifts. Most of our families are within a few kilometres of Mukundapur, so a nurse can usually reach the same day.",
@@ -284,7 +284,7 @@ export const services: Service[] = [
       "Trained male and female attendants for bathing, feeding, diaper change, turning and mobility support.",
     seoTitle: "Patient Attendant & Ayah Service in Mukundapur, Kolkata | Sebaghar",
     seoDescription:
-      "Trained patient attendants and ayah service in Mukundapur, Ajoy Nagar, Kalikapur and nearby. Male & female caretakers for 12-hour and 24-hour live-in duty. Quick replacement.",
+      "Trained patient attendants and aya (ayah) service in Mukundapur, Ajoy Nagar, Kalikapur & nearby — male & female caretakers, 12-hour or 24-hour duty.",
     intro: [
       "Not every patient needs a nurse round the clock — but almost every bedridden patient needs someone to bathe, feed, change and turn them on time. That is what our attendants are trained for. In Kolkata most families simply call this an aya (ayah) or a caretaker — and most call an aya centre the night they need one.",
       "You can choose a male or female attendant, day or night duty, or a 24-hour live-in attendant. If the person doesn't suit your family, tell us and we'll arrange a replacement.",
@@ -328,7 +328,7 @@ export const services: Service[] = [
       "Gentle day-to-day care and company for parents who want to stay in their own home.",
     seoTitle: "Elderly Care at Home in Kolkata (Mukundapur) | Senior Care Service",
     seoDescription:
-      "Caring, patient elderly care at home in Mukundapur and south Kolkata — daily routine help, medicines, walks, company and regular health checks. 12-hour and 24-hour options.",
+      "Elderly care at home in Mukundapur & south Kolkata — daily routine help, medicines, walks, company and health checks. 12-hour and 24-hour caregivers.",
     intro: [
       "Many of the families who call us have children working in Bangalore, Pune or abroad, and parents who don't want to leave the house they've lived in for forty years. We understand that.",
       "Our caregivers help with the daily routine, keep an eye on medicines and BP, take them for a slow walk, and just as importantly, sit and talk. We send the family a short update on WhatsApp so you always know how the day went.",
@@ -372,7 +372,7 @@ export const services: Service[] = [
       "Hospital bed, oxygen, monitor, suction and ICU-trained nurses arranged at home, coordinated with your doctor.",
     seoTitle: "ICU Setup at Home in Kolkata | Home ICU near Mukundapur",
     seoDescription:
-      "Complete home ICU setup in Kolkata — ICU bed, oxygen concentrator, multipara monitor, suction, BiPAP and ICU-trained nurses round the clock. Set up quickly after discharge.",
+      "Home ICU setup in Kolkata — ICU bed, oxygen concentrator, monitor, suction, BiPAP and ICU-trained nurses round the clock, arranged soon after discharge.",
     intro: [
       "For long-term critical patients, an extended ICU stay is tiring and expensive for the whole family. When the treating doctor agrees the patient can be managed at home, we set up the room with the equipment they need and place ICU-experienced nurses in shifts.",
       "We coordinate with the hospital team before discharge so the equipment is installed and tested before the patient arrives home.",
@@ -412,7 +412,7 @@ export const services: Service[] = [
       "Qualified physiotherapists for stroke rehab, knee and hip replacement recovery, back pain and mobility.",
     seoTitle: "Physiotherapy at Home in Mukundapur, Kolkata | Home Physio",
     seoDescription:
-      "Home physiotherapy in Mukundapur, Kalikapur, Santoshpur and nearby — stroke rehab, knee & hip replacement recovery, back and neck pain, elderly mobility. Book a home visit.",
+      "Physiotherapy at home in Mukundapur, Kalikapur, Santoshpur & nearby — stroke rehab, knee & hip replacement recovery, back pain, elderly mobility.",
     intro: [
       "Recovery after a knee replacement or a stroke depends on doing the right exercises every day — and that is hard when getting to a clinic means stairs, traffic and a waiting room.",
       "Our physiotherapists come home, assess the patient, set clear goals and teach the family how to help between sessions.",
@@ -447,7 +447,7 @@ export const services: Service[] = [
       "Oxygen concentrators, hospital beds, wheelchairs, BiPAP and suction machines delivered and installed.",
     seoTitle: "Medical Equipment on Rent in Kolkata | Oxygen Concentrator, Hospital Bed",
     seoDescription:
-      "Rent oxygen concentrators, hospital beds, air mattresses, wheelchairs, BiPAP, CPAP and suction machines in Mukundapur and south-east Kolkata. Delivery and installation included.",
+      "Oxygen concentrator, hospital bed, air mattress, wheelchair, BiPAP and suction machine on rent in Mukundapur & south-east Kolkata, with delivery and setup.",
     intro: [
       "Buying a hospital bed or oxygen concentrator for a few weeks of recovery rarely makes sense. We rent out clean, checked equipment, deliver it and show the family how to use it.",
       "Equipment can be rented on its own or together with a nurse or attendant.",
@@ -520,7 +520,7 @@ export const services: Service[] = [
       "Blood and urine samples collected at home by a trained phlebotomist and sent to a partner lab.",
     seoTitle: "Blood Test at Home in Mukundapur, Kolkata | Home Sample Collection",
     seoDescription:
-      "Home sample collection for blood and urine tests in Mukundapur, Ajoy Nagar, Kalikapur and nearby areas. Trained phlebotomist, early-morning fasting slots, reports on WhatsApp.",
+      "Blood and urine test sample collection at home in Mukundapur, Ajoy Nagar, Kalikapur & nearby — early-morning fasting slots, reports on WhatsApp.",
     intro: [
       "Taking an elderly or bedridden patient to a lab for a fasting blood test is a struggle. We send a trained phlebotomist home, usually in the early morning for fasting tests.",
       "Samples go to a partner lab and the reports are shared with you on WhatsApp and email.",
@@ -552,7 +552,7 @@ export const services: Service[] = [
       "Nursing, dressings, pain and mobility support for the first weeks after an operation or hospital discharge.",
     seoTitle: "Post-Operative Care at Home in Kolkata | After-Surgery Nursing, Mukundapur",
     seoDescription:
-      "Post-operative care at home in Mukundapur and south-east Kolkata — surgical dressing, drain and catheter care, medicines, mobility help and physiotherapy after surgery. 24×7 support.",
+      "Post-operative care at home in Mukundapur & south-east Kolkata — surgical dressing, drain and catheter care, medicines, mobility help and physio. 24×7.",
     intro: [
       "The first two weeks after an operation decide how smoothly recovery goes. Wounds need clean dressings, medicines must be on time, and the patient needs help to get up and walk without falling.",
       "We plan post-operative care around your surgeon's discharge advice — a nurse for dressings and injections, an attendant for day-to-day help, and a physiotherapist when it's time to start moving. Families recovering after surgery at the hospitals along the EM Bypass often have us start on the day of discharge.",
@@ -591,7 +591,7 @@ export const services: Service[] = [
       "Gentle nursing and comfort care at home for patients with cancer or serious long-term illness.",
     seoTitle: "Palliative Care & Cancer Patient Care at Home in Kolkata | Sebaghar",
     seoDescription:
-      "Compassionate palliative and cancer patient care at home in Mukundapur and south-east Kolkata — pain-relief support, nursing, feeding and hygiene care, and help for the family. Day and night.",
+      "Palliative and cancer patient care at home in Mukundapur & south-east Kolkata — pain-relief support, nursing, feeding and hygiene care, day and night.",
     intro: [
       "When treatment shifts from cure to comfort, most families want their loved one at home — in their own bed, with their own people around them. Caring for someone very ill at home is hard, and it shouldn't fall on the family alone.",
       "Our nurses and attendants work with the patient's oncologist or palliative doctor to keep them comfortable: medicines on time, careful positioning, mouth and skin care, feeding help, and a calm presence through long nights.",
@@ -626,7 +626,7 @@ export const services: Service[] = [
       "Patient, trained caregivers for parents living with dementia, Alzheimer's or Parkinson's.",
     seoTitle: "Dementia & Alzheimer's Care at Home in Kolkata | Trained Caregivers",
     seoDescription:
-      "Dementia, Alzheimer's and Parkinson's care at home in Mukundapur and south Kolkata — trained, patient caregivers for daily routine, safety, medicines and night supervision.",
+      "Dementia, Alzheimer's and Parkinson's care at home in Mukundapur & south Kolkata — patient, trained caregivers for routine, safety and night supervision.",
     intro: [
       "A parent with dementia may forget meals, wander at night or become upset in the evenings. It needs patience more than anything — and a routine that stays the same every day.",
       "We place caregivers who are trained to stay calm, keep the routine steady and make the house safer. For families in Kolkata whose children work elsewhere, we also send a short daily update so nobody is left guessing.",
